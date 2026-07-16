@@ -1,0 +1,630 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    width: 100%;
+}
+
+#nav {
+    padding: 3vw 10vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+
+}
+
+.nleft {
+    display: flex;
+    gap: 30px;
+}
+
+#nav a {
+    display: inline-block;
+    font-size: 12px;
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+#nav #Centeratag {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 14px;
+}
+
+#hero {
+    width: 100%;
+    margin-top: 15vw;
+    padding: 0 10vw;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#sustain {
+    width: 10vw;
+}
+
+#sustain p {
+    font-size: 12px;
+    margin: 10px 0;
+    font-weight: 6 00;
+    opacity: .5;
+    line-height: 1;
+    text-transform: capitalize;
+}
+
+#sustain #susimage {
+    width: 100%;
+    overflow: hidden;
+    height: 15vw;
+    position: relative;
+
+}
+
+#susimage img {
+
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#ephemeral {
+    width: 30vw;
+    min-height: 42vw;
+    position: relative;
+
+}
+
+#ephemeral img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#ephemeral #heading {
+    top: -19%;
+    left: -11%;
+    position: absolute;
+}
+
+#ephemeral h1 {
+    font-size: 5.2vw;
+    font-weight: 500;
+    letter-spacing: -.4vw;
+    line-height: 1;
+}
+
+#ephemeral p {
+    width: 40%;
+    font-size: 1.2vw;
+
+    letter-spacing: -.1vw;
+}
+
+#imageandtext {
+    width: fit-content;
+    height: fit-content;
+
+
+}
+
+#visit {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+#circlev {
+    width: 3vw;
+    height: 3vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 1px solid #5e5e5e;
+}
+
+#circlev i {
+    color: #5e5e5e;
+}
+
+#visit h3 {
+    color: #5e5e5e;
+    font-weight: 400;
+}
+
+#motive {
+    margin-top: 10vw;
+    padding: 3vw 10vw;
+    display: flex;
+    justify-content: space-between;
+}
+
+#motive p {
+    position: relative;
+    right: 0;
+    font-size: 1.7vw;
+    width: 85%;
+    text-align: right;
+    letter-spacing: -.12vw;
+    line-height: 1.7;
+}
+
+#motive span {
+    display: inline-block;
+
+    margin: 0 10px;
+    border-radius: 100px;
+    margin: 0 13px;
+    margin-bottom: -12.5px;
+}
+
+#one {
+    width: 80px;
+    height: 50px;
+    background-image: url(bluegirl.jpg);
+    background-size: cover;
+    background-position: 0% 60%;
+}
+
+#two {
+    width: 130px;
+    height: 60px;
+    background-image: url(shaljam.jpg);
+    background-size: cover;
+    background-position: 0% 48%;
+}
+
+#third {
+    width: 80px;
+    height: 50px;
+    background-image: url(grass.jpg);
+    background-size: cover;
+    background-position: 0% 60%;
+}
+
+#picture {
+    padding: 3vw;
+    padding-left: 14vw;
+    padding-right: 12vw;
+    margin-top: 8vw;
+    display: flex;
+    justify-content: space-between  ;
+}
+
+#firstpic {
+    width: 17vw;
+}
+
+#firstpic #picimg {
+    width: 100%;
+    height: 24vw;
+    margin-bottom: 1vw;
+
+}
+#firstpic h1{
+    letter-spacing: -.1vw;
+    font-weight: 400;
+    font-size: 2vw;
+}
+
+#firstpic p {
+    font-size: 14px;
+    margin-top: 10px;
+    opacity: .8;
+}
+#picimg img{
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+#secpic #picimg {
+    width: 100%;
+    height: 37vw;
+    margin-bottom: 1vw;
+}
+#secpic h1{
+    letter-spacing: -.1vw;
+    font-weight: 400;
+    font-size: 2vw;
+}
+
+#secpic {
+    width: 25vw;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+#secpic p {
+    font-size: 1vw;
+    margin-top: 10px;
+    opacity: .8;
+    width: 50%;
+    letter-spacing: -.0.7vw;
+    text-align: right;
+}
+#banner{
+    width: 100%;
+    margin-top: 8vw;
+    display: flex;
+    align-items: center;
+}
+#bimg{
+    width: 65%;
+    height: 60vh;
+    
+}
+#bimg img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 0% 70%;
+}
+#btext{
+    width: 25%;
+    padding: 0 3vw;
+}
+#btext h1{
+    font-size: 2.8vw;
+    font-weight: 400;
+    letter-spacing: -.15vw;
+    line-height: 1;
+ 
+}
+#btext p{
+       margin-top: 20px;
+       width: 60%;
+       font-size: 1vw;
+}
+#future{
+    width: 100%;
+    height: 100vh;
+   background-color: #fff;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   flex-direction: column;
+   overflow: hidden;
+   position: relative;
+}
+#future video{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 100%;
+ opacity: 0;}
+ #ftext{
+    position: relative;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center ;
+    background-color: #fff;
+    padding: 1vw 2vw;
+    border-radius:  5px;
+ }
+
+ #ftext button{
+padding: .8vw 1.7vw;
+font-size: .6vw;
+border-radius: 100px;
+background-color: #fff;
+border: 1px solid #c6c6c6;
+font-weight: 600;
+color: #6f6f6f;
+text-transform: capitalize;
+margin-top: 10px;
+ }
+ /* ===================== TABLET ===================== */
+
+@media (max-width:1024px){
+
+#nav{
+    padding: 30px 50px;
+}
+
+#hero{
+    padding: 0 50px;
+    gap:40px;
+}
+
+#sustain{
+    width:20%;
+}
+
+#sustain #susimage{
+    height:250px;
+}
+
+#ephemeral{
+    width:45%;
+    min-height:auto;
+}
+
+#ephemeral h1{
+    font-size:70px;
+}
+
+#ephemeral p{
+    width:100%;
+    font-size:18px;
+    margin-top:20px;
+}
+
+#ephemeral #heading{
+    position:static;
+    margin-bottom:20px;
+}
+
+#visit{
+    flex-direction:column;
+    justify-content:center;
+}
+
+#circlev{
+    width:55px;
+    height:55px;
+}
+
+#motive{
+    flex-direction:column;
+    gap:20px;
+}
+
+#motive p{
+    width:100%;
+    text-align:left;
+    font-size:22px;
+}
+
+#picture{
+    padding:50px;
+    gap:40px;
+}
+
+#firstpic{
+    width:45%;
+}
+
+#secpic{
+    width:45%;
+}
+
+#firstpic #picimg,
+#secpic #picimg{
+    height:400px;
+}
+
+#firstpic h1,
+#secpic h1{
+    font-size:35px;
+}
+
+#firstpic p,
+#secpic p{
+    font-size:16px;
+    width:100%;
+    text-align:left;
+}
+
+#banner{
+    flex-direction:column;
+}
+
+#bimg{
+    width:100%;
+    height:400px;
+}
+
+#btext{
+    width:100%;
+    padding:40px 50px;
+}
+
+#btext h1{
+    font-size:45px;
+}
+
+#btext p{
+    width:100%;
+    font-size:18px;
+}
+
+#ftext h1{
+    font-size:40px;
+}
+
+#ftext button{
+    padding:14px 35px;
+    font-size:15px;
+}
+
+}
+
+
+/* ===================== MOBILE ===================== */
+
+@media (max-width:768px){
+
+#nav{
+    padding:20px;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.nleft{
+    gap:15px;
+}
+
+#nav #Centeratag{
+    position:static;
+    transform:none;
+    order:-1;
+    width:100%;
+    text-align:center;
+    margin-bottom:10px;
+}
+
+#hero{
+    margin-top:60px;
+    padding:0 20px;
+    flex-direction:column;
+    align-items:center;
+    gap:60px;
+}
+
+#sustain{
+    width:100%;
+}
+
+#sustain #susimage{
+    height:300px;
+}
+
+#ephemeral{
+    width:100%;
+}
+
+#ephemeral #heading{
+    position:static;
+    margin-bottom:20px;
+}
+
+#ephemeral h1{
+    font-size:55px;
+    line-height:1;
+}
+
+#imageandtext{
+    width:100%;
+}
+
+#ephemeral img{
+    width:100%;
+}
+
+#ephemeral p{
+    width:100%;
+    font-size:16px;
+    margin-top:20px;
+}
+
+#visit{
+    flex-direction:row;
+    justify-content:flex-start;
+    width:100%;
+}
+
+#circlev{
+    width:55px;
+    height:55px;
+}
+
+#motive{
+    flex-direction:column;
+    padding:40px 20px;
+}
+
+#motive h3{
+    margin-bottom:20px;
+}
+
+#motive p{
+    width:100%;
+    text-align:left;
+    font-size:18px;
+}
+
+#picture{
+    flex-direction:column;
+    padding:20px;
+    gap:50px;
+}
+
+#firstpic,
+#secpic{
+    width:100%;
+}
+
+#firstpic #picimg,
+#secpic #picimg{
+    height:350px;
+}
+
+#firstpic h1,
+#secpic h1{
+    font-size:32px;
+}
+
+#firstpic p,
+#secpic p{
+    width:100%;
+    text-align:left;
+    font-size:16px;
+}
+
+#banner{
+    flex-direction:column;
+    margin-top:60px;
+}
+
+#bimg{
+    width:100%;
+    height:300px;
+}
+
+#btext{
+    width:100%;
+    padding:30px 20px;
+}
+
+#btext h1{
+    font-size:35px;
+}
+
+#btext p{
+    width:100%;
+    font-size:16px;
+}
+
+#future{
+    height:80vh;
+}
+
+#future video{
+    height:100%;
+    width:auto;
+}
+
+#ftext{
+    padding:20px;
+}
+
+#ftext h1{
+    font-size:30px;
+    text-align:center;
+}
+
+#ftext button{
+    padding:12px 25px;
+    font-size:14px;
+}
+
+}
